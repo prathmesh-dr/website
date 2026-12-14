@@ -37,14 +37,21 @@ p{margin:0}a{color:var(--tealtx)}
 header{background:var(--dark);color:#F6F5F0;position:sticky;top:0;z-index:10}
 #nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-block:14px}
 .logo{display:flex;flex:none}.logo img{height:50px;width:auto;display:block}
-.links{display:flex;flex-wrap:wrap;gap:2px 22px;margin-left:auto}
+.links{display:flex;flex-wrap:wrap;gap:2px 30px;margin-left:auto}
 .links a{color:#E3E6EA;text-decoration:none;font-weight:500;font-size:15px;padding:12px 0;border-bottom:2px solid transparent}
 .links a:hover{color:#fff}.links a[aria-current]{color:var(--lime);border-color:var(--lime)}
+.dd{position:relative;display:flex}
+.ddbtn{display:flex;align-items:center;gap:6px;background:none;border:0;border-bottom:2px solid transparent;color:#E3E6EA;font:500 15px 'Plus Jakarta Sans',sans-serif;padding:12px 0;cursor:pointer}
+.ddbtn:hover{color:#fff}.ddbtn.cur{color:var(--lime);border-color:var(--lime)}
+.ddmenu{display:none;position:absolute;top:100%;left:-16px;min-width:190px;background:#1B222B;border:1px solid #2A313B;border-radius:14px;padding:8px;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.dd:hover .ddmenu,.dd.open .ddmenu{display:flex}
+.ddmenu a{padding:10px 12px!important;border:0!important;border-radius:8px}.ddmenu a:hover{background:#2A313B}.ddmenu a[aria-current]{background:#2A313B}
 .cta{display:flex;gap:10px}.cta .btn{min-height:44px;padding:0 20px;font-size:15px}
 .menu{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:1.5px solid #4A5260;background:none;color:#F6F5F0;align-items:center;justify-content:center;cursor:pointer}
-@media (max-width:1180px){.menu{display:flex}.links,.cta{display:none}
+@media (max-width:1000px){.menu{display:flex}.links,.cta{display:none}
 nav.open .links{display:flex;flex-direction:column;width:100%;margin:0;order:3;gap:0;border-top:1px solid #2A313B}
 nav.open .links a{border-bottom:1px solid #2A313B;padding:14px 0}nav.open .links a[aria-current]{border-bottom-color:#2A313B}
+nav.open .dd{flex-direction:column}nav.open .ddbtn{display:none}nav.open .ddmenu{display:flex;position:static;background:none;border:0;box-shadow:none;padding:0;min-width:0}nav.open .ddmenu a{padding:14px 0!important;border-bottom:1px solid #2A313B!important;border-radius:0}nav.open .ddmenu a:hover,nav.open .ddmenu a[aria-current]{background:none}
 nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </style>
 <header>
@@ -55,13 +62,18 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </button>
 <div class="links">
 <a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#programs">Programs</a>
-<a href="#lab">Future of Work Lab</a>
+<div class="dd" id="dd">
+<button type="button" class="ddbtn" id="ddBtn" aria-expanded="false" aria-controls="ddMenu">About<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="ddmenu" id="ddMenu">
+<a href="#about">About us</a>
 <a href="#partners">Partners</a>
 <a href="#news">News</a>
+</div>
+</div>
+<a href="#programs">Programs</a>
+<a href="#lab">The Lab</a>
 <a href="#careers">Careers</a>
-<a href="#contact">Contact us</a>
+<a href="#contact">Contact</a>
 </div>
 <div class="cta">
 <a class="btn ghost" href="#donate">Donate</a>
@@ -445,11 +457,17 @@ const names=views.map(v=>v.dataset.view);
 const nav=document.getElementById('nav'),btn=document.getElementById('menuBtn'),icon=document.getElementById('menuIcon');
 const setMenu=open=>{nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);icon.setAttribute('d',open?'M6 6l12 12M18 6 6 18':'M4 7h16M4 12h16M4 17h16')};
 btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+const dd=document.getElementById('dd'),ddBtn=document.getElementById('ddBtn');
+const setDd=open=>{dd.classList.toggle('open',open);ddBtn.setAttribute('aria-expanded',open)};
+ddBtn.addEventListener('click',()=>setDd(!dd.classList.contains('open')));
+document.addEventListener('click',e=>{if(!dd.contains(e.target))setDd(false)});
+dd.addEventListener('keydown',e=>{if(e.key==='Escape'){setDd(false);ddBtn.focus()}});
 const titles={home:'Digital Ready',about:'About',programs:'Programs',lab:'Future of Work Lab',partners:'Partners',careers:'Careers',contact:'Contact us',news:'News',apply:'Apply',donate:'Donate'};
 const show=()=>{
   const h=location.hash.slice(1);const name=names.includes(h)?h:'home';
   views.forEach(v=>v.hidden=v.dataset.view!==name);
   document.querySelectorAll('.links a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+name));
+  ddBtn.classList.toggle('cur',['about','partners','news'].includes(name));setDd(false);
   document.title=name==='home'?'Digital Ready':titles[name]+' · Digital Ready';
   setMenu(false);window.scrollTo(0,0);
 };
