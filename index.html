@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Digital Ready</title>
-<meta name="claude:search" content="A multi-page nonprofit website for Digital Ready, a Boston STEM and clean energy pathway program for young adults ages 16 to 25. Visitors switch between Home, About, Programs, Future of Work Lab, Partners, Careers, Contact, Apply and Donate pages from the top menu. Dark charcoal header with lime and teal accents, rounded cards and a circuit-style illustration.">
+<meta name="claude:search" content="A multi-page nonprofit website for Digital Ready, a Boston STEM and clean energy pathway program for young adults ages 16 to 25. Visitors switch between Home, About, Programs, Future of Work Lab, Partners, News, Careers, Contact, Apply and Donate pages, including a press coverage list with links to articles from the top menu. Dark charcoal header with lime and teal accents, rounded cards and a circuit-style illustration.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -37,7 +37,7 @@ p{margin:0}a{color:var(--tealtx)}
 header{background:var(--dark);color:#F6F5F0;position:sticky;top:0;z-index:10}
 #nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-block:14px}
 .logo{display:flex;flex:none}.logo img{height:50px;width:auto;display:block}
-.links{display:flex;flex-wrap:wrap;gap:2px 24px;margin-left:auto}
+.links{display:flex;flex-wrap:wrap;gap:2px 22px;margin-left:auto}
 .links a{color:#E3E6EA;text-decoration:none;font-weight:500;font-size:15px;padding:12px 0;border-bottom:2px solid transparent}
 .links a:hover{color:#fff}.links a[aria-current]{color:var(--lime);border-color:var(--lime)}
 .cta{display:flex;gap:10px}.cta .btn{min-height:44px;padding:0 20px;font-size:15px}
@@ -58,6 +58,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <a href="#programs">Programs</a>
 <a href="#lab">Future of Work Lab</a>
 <a href="#partners">Partners</a>
+<a href="#news">News</a>
 <a href="#careers">Careers</a>
 <a href="#contact">Contact us</a>
 </div>
@@ -86,12 +87,16 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 .logos div{background:var(--card);border-radius:14px;min-height:88px;padding:14px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:15px;color:var(--muted)}
 .bigcta{background:var(--lime);color:#12161C;border-radius:28px;padding:56px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
 .bigcta p{color:#2A3A12;margin-top:12px;font-size:18px}
+.newsgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.news{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)}
+.news:hover{border-color:var(--tealtx)}.news p{color:var(--muted)}
+.news .src{font-size:14px;font-weight:600;color:var(--tealtx)}.news .more{margin-top:auto;font-weight:600;color:var(--tealtx)}
 @media (max-width:640px){.bigcta{padding:30px 24px}.hero .split{padding-block:40px 56px}}
 </style>
 <div class="hero">
 <div class="wrap split">
 <div>
-<span class="pill">Boston · Ages 16–25</span>
+<span class="pill">Boston · Ages 16–25 · Free to join</span>
 <h1>Build your pathway into clean energy and STEM.</h1>
 <p class="lead">Digital Ready activates the creative potential of young people, especially Black and Latinx youth, to design their own route to a high-wage career in Boston's innovation economy.</p>
 <div class="btns"><a class="btn lime" href="#apply">Apply for a studio</a><a class="btn ghost" href="#programs">Explore programs</a></div>
@@ -147,6 +152,15 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <h2 style="text-align:center">Backed by Boston's innovators</h2>
 <p class="lead" style="margin:14px auto 36px;text-align:center">Industry, government and community partners who make the pathway possible.</p>
 <div class="logos"><div>Accenture</div><div>Massachusetts Clean Energy Center</div><div>Massachusetts Life Sciences Center</div><div>Cummings Foundation</div><div>Mass General Brigham</div><div>City of Boston, Economic Opportunity &amp; Inclusion</div></div>
+</div></div>
+
+<div class="sec"><div class="wrap">
+<div class="prow"><h2>In the news</h2><a class="btn ink" href="#news">All news</a></div>
+<div class="newsgrid">
+<a class="news" href="https://www.enr.com/articles/61119-boston-pre-college-stem-program-unveils-maker-space" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Aug 1, 2025</span><h3>Boston Pre-College STEM Program Unveils Maker Space</h3><p>Digital Ready opens the Future of Work Lab in a former Jamaica Plain brewery.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://csrox.org/?p=6458" target="_blank" rel="noopener"><span class="src">Children's Services of Roxbury · Jun 7, 2023</span><h3>$40,000 scholarships for Boston students of color in STEM and health</h3><p>A partnership with the Boston Public Health Commission and Children's Services of Roxbury.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://enr.com/articles/55801-sarah-cherry-rice-changemaker-builds-design-and-construction-program-for-underrepresented-boston-youth" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Jan 26, 2023</span><h3>Sarah Cherry Rice: Changemaker Builds Design and Construction Program for Underrepresented Boston Youth</h3><p>A profile of Digital Ready's founder and executive director.</p><span class="more">Read article ↗</span></a>
+</div>
 </div></div>
 
 <div class="sec"><div class="wrap"><div class="bigcta">
@@ -265,6 +279,56 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </div></div>
 </section>
 
+<!-- NEWS -->
+<section data-view="news" hidden>
+<style>
+.newsgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.news{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)}
+.news:hover{border-color:var(--tealtx)}.news p{color:var(--muted)}
+.news .src{font-size:14px;font-weight:600;color:var(--tealtx)}.news .more{margin-top:auto;font-weight:600;color:var(--tealtx)}
+.quotes{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.quotes figure{margin:0;background:var(--teal);color:#F6F5F0;border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:18px}
+.quotes blockquote{margin:0;font-family:Sora,sans-serif;font-size:21px;line-height:1.3;font-weight:600}
+.quotes figcaption{font-weight:600;color:var(--lime)}.quotes figcaption span{display:block;font-weight:400;font-size:14px;color:#CFE3E0}
+.story{border:1.5px dashed var(--line);border-radius:20px;padding:26px;color:var(--muted);display:flex;flex-direction:column;gap:8px}
+</style>
+<div class="ph"><div class="wrap"><p class="kick">News</p><h1>Digital Ready in the news.</h1><p class="lead">Stories, press and what people are saying about our students, studios and the Future of Work Lab.</p></div></div>
+<div class="sec"><div class="wrap">
+<h2 style="margin-bottom:32px">What people say</h2>
+<div class="quotes">
+<figure><blockquote>“Our apprentices are designing real projects alongside architects, engineers and local artists.”</blockquote><figcaption>Betza Valdez, Digital Ready<span>via Engineering News-Record</span></figcaption></figure>
+<figure><blockquote>“Sarah has brought a high amount of energy and excitement to this collaboration.”</blockquote><figcaption>Steve Schreiber, UMass Amherst Architecture<span>via Engineering News-Record</span></figcaption></figure>
+<figure><blockquote>“Provides a passageway for students who might not have had one.”</blockquote><figcaption>Dawson-Head, UMass Amherst<span>via UMass Amherst News</span></figcaption></figure>
+</div>
+</div></div>
+<div class="band sec"><div class="wrap">
+<h2 style="margin-bottom:32px">Press coverage</h2>
+<div class="newsgrid">
+<a class="news" href="https://www.enr.com/articles/61119-boston-pre-college-stem-program-unveils-maker-space" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Aug 1, 2025</span><h3>Boston Pre-College STEM Program Unveils Maker Space</h3><p>Digital Ready opens the Future of Work Lab in a former Jamaica Plain brewery.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://csrox.org/?p=6458" target="_blank" rel="noopener"><span class="src">Children's Services of Roxbury · Jun 7, 2023</span><h3>$40,000 scholarships for Boston students of color in STEM and health</h3><p>A partnership with the Boston Public Health Commission and Children's Services of Roxbury.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://enr.com/articles/55801-sarah-cherry-rice-changemaker-builds-design-and-construction-program-for-underrepresented-boston-youth" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Jan 26, 2023</span><h3>Sarah Cherry Rice: Changemaker Builds Design and Construction Program for Underrepresented Boston Youth</h3><p>A profile of Digital Ready's founder and executive director.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://www.umass.edu/news/article/students-boston-public-schools-explore-stem-futures-umass-amherst" target="_blank" rel="noopener"><span class="src">UMass Amherst News · Dec 10, 2021</span><h3>Students from Boston Public Schools Explore STEM Futures at UMass Amherst</h3><p>The first Living Learning Lab cohort visits the Amherst campus.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://www.umass.edu/news/article/umass-digital-ready-offer-early-college-stem-living-learning-lab-boston-students" target="_blank" rel="noopener"><span class="src">UMass Amherst News</span><h3>UMass, Digital Ready Offer Early College STEM Living Learning Lab for Boston Students</h3><p>A no-cost head start to a STEM degree for Boston Public Schools graduates.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://blogs.autodesk.com/learn-lab/?p=181" target="_blank" rel="noopener"><span class="src">Autodesk News · Feb 2, 2021</span><h3>New &quot;Year 13&quot; Program Brings Technical Training, College Credits and Job Pathways to Boston Public High School Graduates</h3><p>The launch of Digital Ready's bridge year between high school, college and industry.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://www.theeduledger.com/stem/article/15107361/boston-partnership-connects-high-school-grads-to-high-tech-careers" target="_blank" rel="noopener"><span class="src">Diverse: Issues In Higher Education · Jul 28, 2020</span><h3>Boston Partnership Connects High School Grads to High-Tech Careers</h3><p>Digital Ready, Wentworth Institute of Technology and the Barr Foundation launch Year 13.</p><span class="more">Read article ↗</span></a>
+<a class="news" href="https://www.payette.com/cool-stuff/digital-ready/" target="_blank" rel="noopener"><span class="src">PAYETTE · Blog</span><h3>Am I ‘digital ready?’</h3><p>An architect reflects on mentoring a student in Digital Ready's Summer Studios.</p><span class="more">Read article ↗</span></a>
+</div>
+</div></div>
+<div class="sec"><div class="wrap">
+<h2 style="margin-bottom:12px">Student stories</h2>
+<p class="lead" style="margin-bottom:28px">In their own words: what students built, learned and went on to do.</p>
+<div class="grid">
+<div class="story"><h3 style="color:var(--ink)">Student story</h3><p>Add a quote, name and studio from a current student or alum.</p></div>
+<div class="story"><h3 style="color:var(--ink)">Student story</h3><p>Add a quote, name and studio from a current student or alum.</p></div>
+<div class="story"><h3 style="color:var(--ink)">Student story</h3><p>Add a quote, name and studio from a current student or alum.</p></div>
+</div>
+</div></div>
+<div class="sec" style="padding-top:0"><div class="wrap"><div class="bigcta">
+<div style="flex:1 1 440px"><h2>Writing about Digital Ready?</h2><p>For press and media requests, email info@digitalready.org.</p></div>
+<a class="btn ink" href="#contact">Contact us</a>
+</div></div></div>
+</section>
+
 <!-- CAREERS -->
 <section data-view="careers" hidden>
 <style>
@@ -366,7 +430,7 @@ footer .base{border-top:1px solid #2A313B;padding:20px 24px 30px;font-size:13px;
 <footer>
 <div class="wrap cols">
 <div><img src="logo.png" alt="Digital Ready" style="height:54px;width:auto;margin-bottom:14px"><p>Pathways into STEM and clean energy careers for Boston's young adults.</p></div>
-<div><b>Explore</b><a href="#about">About</a><a href="#programs">Programs</a><a href="#lab">Future of Work Lab</a><a href="#partners">Partners</a></div>
+<div><b>Explore</b><a href="#about">About</a><a href="#programs">Programs</a><a href="#lab">Future of Work Lab</a><a href="#partners">Partners</a><a href="#news">News</a></div>
 <div><b>Get involved</b><a href="#apply">Apply</a><a href="#careers">Careers</a><a href="#donate">Donate</a><a href="#contact">Contact us</a></div>
 <div><b>Visit</b><p>Future of Work Lab<br>3377 Washington Street<br>Boston, MA</p><p style="color:var(--lime);margin-top:8px">info@digitalready.org</p></div>
 </div>
@@ -380,7 +444,7 @@ const names=views.map(v=>v.dataset.view);
 const nav=document.getElementById('nav'),btn=document.getElementById('menuBtn'),icon=document.getElementById('menuIcon');
 const setMenu=open=>{nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);icon.setAttribute('d',open?'M6 6l12 12M18 6 6 18':'M4 7h16M4 12h16M4 17h16')};
 btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
-const titles={home:'Digital Ready',about:'About',programs:'Programs',lab:'Future of Work Lab',partners:'Partners',careers:'Careers',contact:'Contact us',apply:'Apply',donate:'Donate'};
+const titles={home:'Digital Ready',about:'About',programs:'Programs',lab:'Future of Work Lab',partners:'Partners',careers:'Careers',contact:'Contact us',news:'News',apply:'Apply',donate:'Donate'};
 const show=()=>{
   const h=location.hash.slice(1);const name=names.includes(h)?h:'home';
   views.forEach(v=>v.hidden=v.dataset.view!==name);
