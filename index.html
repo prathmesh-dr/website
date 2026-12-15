@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Digital Ready</title>
@@ -8,7 +7,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#F6F5F0,#0E1116);--ink:light-dark(#12161C,#EEF0EA);--muted:light-dark(#4A515B,#A9B0B9);--card:light-dark(#FFFFFF,#171C23);--line:light-dark(#E2E0D8,#2A313B);--band:light-dark(#EDEBE3,#141920);--teal:#0B4F4A;--tealtx:light-dark(#0B4F4A,#7FD3C8);--lime:#C8F55A;--dark:#12161C;--soft:light-dark(#E4F0EE,#16302D)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -56,7 +55,6 @@ nav.open .links a{border-bottom:1px solid #2A313B;padding:14px 0}nav.open .links
 nav.open .dd{flex-direction:column}nav.open .ddbtn{display:none}nav.open .ddmenu{display:flex;position:static;background:none;border:0;box-shadow:none;padding:0;min-width:0}nav.open .ddmenu a{padding:14px 0!important;border-bottom:1px solid #2A313B!important;border-radius:0}nav.open .ddmenu a:hover,nav.open .ddmenu a[aria-current]{background:none}
 nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </style>
-<div id="announce" hidden style="background:var(--lime);color:#12161C;text-align:center;font-weight:600;font-size:15px;padding:10px 16px"></div>
 <header>
 <nav class="wrap" id="nav" aria-label="Main">
 <a class="logo" href="#home" aria-label="Digital Ready home"><img src="logo.png" alt="Digital Ready"></a>
@@ -64,7 +62,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"></path></svg>
 </button>
 <div class="links">
-<a href="#home">Home</a>
+<a href="#home" aria-current="">Home</a>
 <div class="dd" id="dd">
 <button type="button" class="ddbtn" id="ddBtn" aria-expanded="false" aria-controls="ddMenu">About<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
 <div class="ddmenu" id="ddMenu">
@@ -131,11 +129,17 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <div class="card"><h3>Meet the industry</h3><p>Career chats and site visits that build your professional network.</p></div>
 <div class="card"><h3>Walk away with proof</h3><p>A digital portfolio of real projects, professional references and college recommendation letters.</p></div></div>
 </div>
-</div></div>
+</div>
 
 <div class="tealband sec"><div class="wrap">
 <div class="prow"><div><p class="kick" style="color:var(--lime)"><span data-set="term">Spring 2027</span> pathways</p><h2>Six pathways. One lab.</h2></div><a class="btn lime" href="#programs">See all pathways</a></div>
-<div class="grid" id="homePrograms" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))"></div>
+<div class="grid" id="homePrograms" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))"><a class="card" href="#programs" style="text-decoration:none;color:var(--ink)"><span class="dot" style="background:#9DBCE0;width:28px;height:28px"></span><h3>ACE</h3><p>Design and build the places people rely on, from sketch to Autodesk Revit.</p><p style="font-size:14px;font-weight:600;color:var(--ink);margin-top:auto">Tue &amp; Thu, 3:00–6:00 pm</p></a><a class="card" href="#programs" style="text-decoration:none;color:var(--ink)"><span class="dot" style="background:#5DBE7A;width:28px;height:28px"></span><h3>Clean Energy</h3><p>Energy efficiency, building performance and renewables, with BPI and NCCER credentials.</p><p style="font-size:14px;font-weight:600;color:var(--ink);margin-top:auto">Tue &amp; Thu, 3:00–6:00 pm</p></a><a class="card" href="#programs" style="text-decoration:none;color:var(--ink)"><span class="dot" style="background:#5DBE7A;width:28px;height:28px"></span><h3>Electrical</h3><p>Wiring, circuits, installation and safety, toward an NCCER certificate.</p><p style="font-size:14px;font-weight:600;color:var(--ink);margin-top:auto">Mon &amp; Wed, 3:00–6:00 pm</p></a><a class="card" href="#programs" style="text-decoration:none;color:var(--ink)"><span class="dot" style="background:#FFA766;width:28px;height:28px"></span><h3>Biotechnology</h3><p>Lab techniques and genetics, ending with work-based learning at Biogen.</p><p style="font-size:14px;font-weight:600;color:var(--ink);margin-top:auto">Mon &amp; Wed, 3:00–6:00 pm</p></a><a class="card" href="#programs" style="text-decoration:none;color:var(--ink)"><span class="dot" style="background:#FF5A1F;width:28px;height:28px"></span><h3>Robotics &amp; Automation</h3><p>Design, build and program robots, from fundamentals and AI to industrial automation.</p><p style="font-size:14px;font-weight:600;color:var(--ink);margin-top:auto">Tue &amp; Thu, 3:00–6:00 pm</p></a><a class="card" href="#programs" style="text-decoration:none;color:var(--ink)"><span class="dot" style="background:#D063D0;width:28px;height:28px"></span><h3>Advanced Manufacturing</h3><p>CAD, 3D printing, laser cutting and CNC, toward a manufacturing certification.</p><p style="font-size:14px;font-weight:600;color:var(--ink);margin-top:auto">Wed &amp; Fri, 3:00–6:00 pm</p></a></div>
+</div></div>
+
+<div class="sec"><div class="wrap">
+<style>.innov{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}.innov img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block}.swipe{display:none;font-size:14px;color:var(--muted);margin-top:10px}@media (max-width:640px){.innov{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;margin-inline:-24px;padding-inline:24px;scroll-padding-inline:24px}.innov img{flex:0 0 78%;scroll-snap-align:start;border-radius:16px}.swipe{display:block}}</style>
+<div class="prow"><div><p class="kick">Our students</p><h2>Meet the future innovators.</h2></div><a class="btn ink" href="#apply">Become one</a></div>
+<div class="innov" tabindex="0" aria-label="Student photos"><img src="photos/teleop.jpg" alt="A student guides a white leader robot arm, labeled Future Robotics Engineer" width="960" height="1200" loading="lazy"><img src="photos/innovator-prototyping-specialist-1.jpg" alt="A smiling student beside a 3D printer and an orange printed part, labeled Future Prototyping Specialist" width="960" height="1200" loading="lazy"><img src="photos/innovator-electrician.jpg" alt="A student testing a circuit board with a probe, labeled Future Electrician" width="960" height="1200" loading="lazy"><img src="photos/arm-build.jpg" alt="A student testing a black robot arm, labeled Future Automation Technician" width="960" height="1200" loading="lazy"><img src="photos/innovator-energy-auditor.jpg" alt="A smiling student working on a laptop, labeled Future Energy Auditor" width="960" height="1200" loading="lazy"><img src="photos/innovator-microgrid-technician.jpg" alt="A student wiring a small solar panel to a multimeter, labeled Future Microgrid Technician" width="960" height="1200" loading="lazy"><img src="photos/lab-bench.jpg" alt="A student programming robot arms at a lab bench, labeled Future Robotics Programmer" width="960" height="1200" loading="lazy"><img src="photos/innovator-prototyping-specialist-2.jpg" alt="A student inspecting a circuit board, labeled Future Prototyping Specialist" width="960" height="1200" loading="lazy"><img src="photos/innovator-solar-technician.jpg" alt="A smiling student, labeled Future Solar Energy Technician" width="960" height="1200" loading="lazy"></div><p class="swipe">Swipe to see more →</p>
 </div></div>
 
 <div class="sec"><div class="wrap split">
@@ -151,12 +155,12 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <div class="band sec"><div class="wrap">
 <h2 style="text-align:center">Backed by Boston's innovators</h2>
 <p class="lead" style="margin:14px auto 36px;text-align:center">Industry, government, health and workforce partners who make the pathway possible.</p>
-<div class="logos" data-partners></div>
+<div class="logos" data-partners=""><div><img src="logos/accenture.png" alt="Accenture" loading="lazy" style="width: 161px;"></div><div><img src="logos/masscec.png" alt="Massachusetts Clean Energy Center" loading="lazy" style="width: 190px;"></div><div><img src="logos/mlsc.png" alt="Massachusetts Life Sciences Center" loading="lazy" style="width: 190px;"></div><div><img src="logos/cummings.png" alt="Cummings Foundation" loading="lazy" style="width: 142px;"></div><div><img src="logos/mgb.png" alt="Mass General Brigham" loading="lazy" style="width: 190px;"></div><div><img src="logos/bphc.png" alt="Boston Public Health Commission" loading="lazy" style="width: 76px;"></div><div><img src="logos/commcorp.png" alt="Commonwealth Corporation" loading="lazy" style="width: 180px;"></div><div><img src="logos/masshire.png" alt="MassHire Metro North Career Center" loading="lazy" style="width: 93px;"></div><div><img src="logos/tacc.png" alt="The American City Coalition" loading="lazy" style="width: 119px;"></div><div><img src="logos/partner7.png" alt="Partner organization" loading="lazy" style="width: 40px;"></div></div>
 </div></div>
 
 <div class="sec"><div class="wrap">
 <div class="prow"><h2>In the news</h2><a class="btn ink" href="#news">All news</a></div>
-<div class="newsgrid" id="homeNews"></div>
+<div class="newsgrid" id="homeNews"><a class="news" href="https://www.enr.com/articles/61119-boston-pre-college-stem-program-unveils-maker-space" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Aug 1, 2025</span><h3>Boston Pre-College STEM Program Unveils Maker Space</h3><p>Digital Ready opens the Future of Work Lab in a former Jamaica Plain brewery.</p><span class="more">Read article ↗</span></a><a class="news" href="https://csrox.org/?p=6458" target="_blank" rel="noopener"><span class="src">Children's Services of Roxbury · Jun 7, 2023</span><h3>$40,000 scholarships for Boston students of color in STEM and health</h3><p>A partnership with the Boston Public Health Commission and Children's Services of Roxbury.</p><span class="more">Read article ↗</span></a><a class="news" href="https://enr.com/articles/55801-sarah-cherry-rice-changemaker-builds-design-and-construction-program-for-underrepresented-boston-youth" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Jan 26, 2023</span><h3>Sarah Cherry Rice: Changemaker Builds Design and Construction Program for Underrepresented Boston Youth</h3><p>A profile of Digital Ready's founder and executive director.</p><span class="more">Read article ↗</span></a></div>
 </div></div>
 
 <div class="sec"><div class="wrap"><div class="bigcta">
@@ -173,7 +177,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </style>
 
 <!-- ABOUT -->
-<section data-view="about" hidden>
+<section data-view="about" hidden="">
 <div class="ph"><div class="wrap"><p class="kick">About us</p><h1>The city is our lab.</h1><p class="lead">We make the line between school and the working world thinner, so young adults can see, try and claim careers in Boston's innovation economy.</p></div></div>
 <div class="sec"><div class="wrap split" style="align-items:flex-start">
 <div><h2>Our mission</h2></div>
@@ -198,7 +202,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </section>
 
 <!-- PROGRAMS -->
-<section data-view="programs" hidden>
+<section data-view="programs" hidden="">
 <style>
 .prog{display:grid;gap:20px}
 .prog .card{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;align-items:start}
@@ -229,7 +233,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 .steps b{display:block;font-family:Sora,sans-serif;font-size:20px;margin-bottom:6px}
 </style>
 <div class="ph"><div class="wrap"><p class="kick">Programs · <span data-set="term">Spring 2027</span> · <span data-set="termDates">February 1 – May 28</span></p><h1>Six pathways into the future of work.</h1><p class="lead">For young people ages 16–24. Each pathway runs from summer exploration through fall and spring courses to real work experience, all at the Future of Work Lab.</p></div></div>
-<div class="sec"><div class="wrap prog" id="programList"></div></div>
+<div class="sec"><div class="wrap prog" id="programList"><article class="pw" style="--c:#9DBCE0"><div class="head"><span class="dot" style="background:#9DBCE0"></span><div><h2 style="font-size:30px">ACE</h2><p class="sub">Architecture, Construction &amp; Engineering</p></div></div><p class="desc">Architecture, Construction, and Engineering careers bring together creativity, technical knowledge and problem-solving to design, build and improve the places and systems people rely on every day.</p><ol class="journey"><li><span class="season">Summer</span><b>Summer Exploratory</b><span class="cred">Start your digital portfolio</span></li><li><span class="season">Fall</span><b>Fundamentals of Visual Arts</b><span class="cred">3 college credits</span></li><li><span class="season">Spring</span><b>Work-Based Learning I: Autodesk Revit</b></li></ol><div class="meta"><span><b>Meets:</b> Tue &amp; Thu, 3:00–6:00 pm · Open Studio Mon</span><span><b>Partners:</b> Quincy College, Autodesk, Massachusetts Clean Energy Center</span></div></article><article class="pw" style="--c:#5DBE7A"><div class="head"><span class="dot" style="background:#5DBE7A"></span><div><h2 style="font-size:30px">Clean Energy</h2></div></div><p class="desc">Clean Energy careers bring together science, technology and problem-solving to improve energy efficiency, building performance and environmental sustainability. It's a growing field, especially as Massachusetts invests in cleaner energy across the Commonwealth.</p><ol class="journey"><li><span class="season">Summer</span><b>Summer Exploratory</b><span class="cred">BPI Certificate</span></li><li><span class="season">Fall</span><b>Electrical Level I + Intro to Green Tech</b><span class="cred">NCCER + BPI Certificates</span></li><li><span class="season">Spring</span><b>Digital Principles + Electrical Level I</b><span class="cred">4 college credits + NCCER Certificate</span></li></ol><div class="meta"><span><b>Meets:</b> Tue &amp; Thu, 3:00–6:00 pm · Open Studio Mon</span><span><b>Partners:</b> BPI, Franklin Cummings Tech, NCCER, Massachusetts Clean Energy Center</span></div></article><article class="pw" style="--c:#5DBE7A"><div class="head"><span class="dot" style="background:#5DBE7A"></span><div><h2 style="font-size:30px">Electrical</h2></div></div><p class="desc">Electrical careers combine technical knowledge, precision and problem-solving to power the homes, businesses and systems people rely on. Learn wiring, circuits, electrical systems, installation, maintenance and safety.</p><ol class="journey"><li><span class="season">Spring</span><b>Electrical Level I</b><span class="cred">NCCER Certificate</span></li></ol><div class="meta"><span><b>Meets:</b> Mon &amp; Wed, 3:00–6:00 pm</span><span><b>Partners:</b> NCCER</span></div></article><article class="pw" style="--c:#FFA766"><div class="head"><span class="dot" style="background:#FFA766"></span><div><h2 style="font-size:30px">Biotechnology</h2></div></div><p class="desc">Biotechnology careers bring together biology, technology and discovery to improve health, protect the environment and advance agriculture and research. Use lab techniques, genetics and new tools to solve real problems in medicine, forensics, microbiology and beyond.</p><ol class="journey"><li><span class="season">Summer</span><b>Summer Exploratory</b><span class="cred">1 micro-credential</span></li><li><span class="season">Fall</span><b>Biotechnology I</b><span class="cred">4 college credits + 3 micro-credentials</span></li><li><span class="season">Spring</span><b>Work-Based Learning I @ Biogen</b><span class="cred">2 micro-credentials</span></li></ol><div class="meta"><span><b>Meets:</b> Mon &amp; Wed, 3:00–6:00 pm</span><span><b>Partners:</b> Massachusetts Life Sciences Center, BCSI, Quincy College, Biogen</span></div></article><article class="pw" style="--c:#FF5A1F"><div class="head"><span class="dot" style="background:#FF5A1F"></span><div><h2 style="font-size:30px">Robotics &amp; Automation</h2></div></div><p class="desc">Robotics and Automation careers combine engineering, programming, electronics and mechanical design. Design, build, program and test robotic and automated systems used in manufacturing, healthcare, transportation and more.</p><ol class="journey"><li><span class="season">Fall</span><b>Robotics &amp; Automation Fundamentals + AI</b></li><li><span class="season">Spring</span><b>Industrial Robotics, Controls &amp; Smart Automation</b></li><li><span class="season">Summer</span><b>Industry Internship</b><span class="cred">Optional</span></li></ol><div class="meta"><span><b>Meets:</b> Tue &amp; Thu, 3:00–6:00 pm</span><span><b>Partners:</b> RECF</span></div></article><article class="pw" style="--c:#D063D0"><div class="head"><span class="dot" style="background:#D063D0"></span><div><h2 style="font-size:30px">Advanced Manufacturing</h2></div></div><p class="desc">Advanced Manufacturing careers combine digital design, technology, creativity and hands-on problem-solving. Use CAD, 3D printing, laser cutting and CNC to design, prototype and produce real products.</p><ol class="journey"><li><span class="season">Fall</span><b>Digital Design &amp; Fabrication Fundamentals</b><span class="cred">Fusion 360</span></li><li><span class="season">Spring</span><b>Advanced Manufacturing II</b><span class="cred">Manufacturing Certification</span></li><li><span class="season">Summer</span><b>Industry Internship</b><span class="cred">Optional</span></li></ol><div class="meta"><span><b>Meets:</b> Wed &amp; Fri, 3:00–6:00 pm</span><span><b>Partners:</b> Autodesk, Massachusetts Clean Energy Center</span></div></article></div></div>
 <div class="tealband sec"><div class="wrap split">
 <div><p class="kick" style="color:var(--lime)">Every pathway</p><h2>More than a class.</h2></div>
 <p class="lead" style="color:#CFE3E0">Students work on real projects, meet professionals through career chats and site visits, and finish with a digital portfolio, professional references and college recommendation letters.</p>
@@ -246,7 +250,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </section>
 
 <!-- LAB -->
-<section data-view="lab" hidden>
+<section data-view="lab" hidden="">
 <style>
 .photos{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .photos figure{margin:0}.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;display:block}.photos figcaption{font-size:14px;color:var(--muted);margin-top:8px}
@@ -261,9 +265,9 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <div class="card"><h3>Community space</h3><p>Public workshops and learning events for the neighborhood.</p></div>
 </div>
 </div></div>
-<div class="band sec" id="photosSec" hidden><div class="wrap">
+<div class="band sec" id="photosSec"><div class="wrap">
 <h2 style="margin-bottom:28px">Inside the lab</h2>
-<div class="photos" id="photos"></div>
+<div class="photos" id="photos"><figure><img src="photos/teleop.jpg" alt="Teleoperating SO-101 robot arms: the follower copies the leader." loading="lazy"><figcaption>Teleoperating SO-101 robot arms: the follower copies the leader.</figcaption></figure><figure><img src="photos/arm-build.jpg" alt="Testing a robot arm build in the Robotics Lab." loading="lazy"><figcaption>Testing a robot arm build in the Robotics Lab.</figcaption></figure><figure><img src="photos/lab-bench.jpg" alt="Setting up robot arms at a lab workbench." loading="lazy"><figcaption>Setting up robot arms at a lab workbench.</figcaption></figure></div>
 </div></div>
 <div class="sec"><div class="wrap"><div class="bigcta">
 <div style="flex:1 1 440px"><h2>Come see it.</h2><p>Future of Work Lab · 3377 Washington Street, Boston, MA</p></div>
@@ -272,10 +276,10 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </section>
 
 <!-- PARTNERS -->
-<section data-view="partners" hidden>
+<section data-view="partners" hidden="">
 <div class="ph"><div class="wrap"><p class="kick">Partners</p><h1>Built with Boston's innovators.</h1><p class="lead">Industry, government and community partners open their doors, share expertise and fund the pathway.</p></div></div>
 <div class="sec"><div class="wrap">
-<div class="logos" data-partners></div>
+<div class="logos" data-partners=""><div><img src="logos/accenture.png" alt="Accenture" loading="lazy" style="width: 161px;"></div><div><img src="logos/masscec.png" alt="Massachusetts Clean Energy Center" loading="lazy" style="width: 190px;"></div><div><img src="logos/mlsc.png" alt="Massachusetts Life Sciences Center" loading="lazy" style="width: 190px;"></div><div><img src="logos/cummings.png" alt="Cummings Foundation" loading="lazy" style="width: 142px;"></div><div><img src="logos/mgb.png" alt="Mass General Brigham" loading="lazy" style="width: 190px;"></div><div><img src="logos/bphc.png" alt="Boston Public Health Commission" loading="lazy" style="width: 76px;"></div><div><img src="logos/commcorp.png" alt="Commonwealth Corporation" loading="lazy" style="width: 180px;"></div><div><img src="logos/masshire.png" alt="MassHire Metro North Career Center" loading="lazy" style="width: 93px;"></div><div><img src="logos/tacc.png" alt="The American City Coalition" loading="lazy" style="width: 119px;"></div><div><img src="logos/partner7.png" alt="Partner organization" loading="lazy" style="width: 40px;"></div></div>
 </div></div>
 <div class="band sec"><div class="wrap">
 <h2 style="margin-bottom:36px">Ways to partner</h2>
@@ -290,7 +294,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </section>
 
 <!-- NEWS -->
-<section data-view="news" hidden>
+<section data-view="news" hidden="">
 <style>
 .newsgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .news{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)}
@@ -305,13 +309,13 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <div class="ph"><div class="wrap"><p class="kick">News</p><h1>Digital Ready in the news.</h1><p class="lead">Stories, press and what people are saying about our students, pathways and the Future of Work Lab.</p></div></div>
 <div class="sec"><div class="wrap">
 <h2 style="margin-bottom:32px">What people say</h2>
-<div class="quotes" id="quotes"></div>
+<div class="quotes" id="quotes"><figure><blockquote>“Our apprentices are designing real projects alongside architects, engineers and local artists.”</blockquote><figcaption>Betza Valdez, Digital Ready<span>via Engineering News-Record</span></figcaption></figure><figure><blockquote>“Sarah has brought a high amount of energy and excitement to this collaboration.”</blockquote><figcaption>Steve Schreiber, UMass Amherst Architecture<span>via Engineering News-Record</span></figcaption></figure><figure><blockquote>“Provides a passageway for students who might not have had one.”</blockquote><figcaption>Erika Dawson-Head, UMass Amherst<span>via UMass Amherst News</span></figcaption></figure></div>
 </div></div>
 <div class="band sec"><div class="wrap">
 <h2 style="margin-bottom:32px">Press coverage</h2>
-<div class="newsgrid" id="newsList"></div>
+<div class="newsgrid" id="newsList"><a class="news" href="https://www.enr.com/articles/61119-boston-pre-college-stem-program-unveils-maker-space" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Aug 1, 2025</span><h3>Boston Pre-College STEM Program Unveils Maker Space</h3><p>Digital Ready opens the Future of Work Lab in a former Jamaica Plain brewery.</p><span class="more">Read article ↗</span></a><a class="news" href="https://csrox.org/?p=6458" target="_blank" rel="noopener"><span class="src">Children's Services of Roxbury · Jun 7, 2023</span><h3>$40,000 scholarships for Boston students of color in STEM and health</h3><p>A partnership with the Boston Public Health Commission and Children's Services of Roxbury.</p><span class="more">Read article ↗</span></a><a class="news" href="https://enr.com/articles/55801-sarah-cherry-rice-changemaker-builds-design-and-construction-program-for-underrepresented-boston-youth" target="_blank" rel="noopener"><span class="src">Engineering News-Record · Jan 26, 2023</span><h3>Sarah Cherry Rice: Changemaker Builds Design and Construction Program for Underrepresented Boston Youth</h3><p>A profile of Digital Ready's founder and executive director.</p><span class="more">Read article ↗</span></a><a class="news" href="https://www.umass.edu/news/article/students-boston-public-schools-explore-stem-futures-umass-amherst" target="_blank" rel="noopener"><span class="src">UMass Amherst News · Dec 10, 2021</span><h3>Students from Boston Public Schools Explore STEM Futures at UMass Amherst</h3><p>The first Living Learning Lab cohort visits the Amherst campus.</p><span class="more">Read article ↗</span></a><a class="news" href="https://www.umass.edu/news/article/umass-digital-ready-offer-early-college-stem-living-learning-lab-boston-students" target="_blank" rel="noopener"><span class="src">UMass Amherst News</span><h3>UMass, Digital Ready Offer Early College STEM Living Learning Lab for Boston Students</h3><p>A no-cost head start to a STEM degree for Boston Public Schools graduates.</p><span class="more">Read article ↗</span></a><a class="news" href="https://blogs.autodesk.com/learn-lab/?p=181" target="_blank" rel="noopener"><span class="src">Autodesk News · Feb 2, 2021</span><h3>New "Year 13" Program Brings Technical Training, College Credits and Job Pathways to Boston Public High School Graduates</h3><p>The launch of Digital Ready's bridge year between high school, college and industry.</p><span class="more">Read article ↗</span></a><a class="news" href="https://www.theeduledger.com/stem/article/15107361/boston-partnership-connects-high-school-grads-to-high-tech-careers" target="_blank" rel="noopener"><span class="src">Diverse: Issues In Higher Education · Jul 28, 2020</span><h3>Boston Partnership Connects High School Grads to High-Tech Careers</h3><p>Digital Ready, Wentworth Institute of Technology and the Barr Foundation launch Year 13.</p><span class="more">Read article ↗</span></a><a class="news" href="https://www.payette.com/cool-stuff/digital-ready/" target="_blank" rel="noopener"><span class="src">PAYETTE · Blog</span><h3>Am I ‘digital ready?’</h3><p>An architect reflects on mentoring a student in Digital Ready's Summer Studios.</p><span class="more">Read article ↗</span></a></div>
 </div></div>
-<div class="sec" id="storiesSec" hidden><div class="wrap">
+<div class="sec" id="storiesSec" hidden=""><div class="wrap">
 <h2 style="margin-bottom:12px">Student stories</h2>
 <p class="lead" style="margin-bottom:28px">In their own words: what students built, learned and went on to do.</p>
 <div class="grid" id="stories"></div>
@@ -323,7 +327,7 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </section>
 
 <!-- CAREERS -->
-<section data-view="careers" hidden>
+<section data-view="careers" hidden="">
 <style>
 .roles{display:flex;flex-direction:column;gap:12px}
 .role{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;text-decoration:none;color:var(--ink)}
@@ -342,20 +346,20 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </div></div>
 <div class="band sec"><div class="wrap">
 <div class="prow" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:24px"><h2>Open roles</h2><p style="color:var(--muted)">All roles are in person in Boston, MA.</p></div>
-<div class="roles" id="rolesOpen"></div>
-<p id="noOpen" style="color:var(--muted)" hidden>No open roles right now. Check back soon, or see the seasonal roles below.</p>
+<div class="roles" id="rolesOpen"><a class="role" href="https://careerservices.fas.harvard.edu/jobs/digital-ready-project-manager-of-partnerships/" target="_blank" rel="noopener"><div><h3>Project Manager of Partnerships</h3><p>Build employer partnerships and run career exploration: industry visits, job shadowing, guest speakers and networking for young adults.</p></div><span class="chip">Full-time · Open now</span><span>View listing ↗</span></a></div>
+<p id="noOpen" style="color:var(--muted)" hidden="">No open roles right now. Check back soon, or see the seasonal roles below.</p>
 <h3 style="margin:40px 0 16px">Roles we hire for each season</h3>
-<div class="roles" id="rolesSeasonal"></div>
+<div class="roles" id="rolesSeasonal"><a class="role" href="#contact"><div><h3>Lab Leader</h3><p>Mentor and support students during studios and college-level courses. Great for current undergrads.</p></div><span class="chip">Seasonal</span><span>Get in touch →</span></a><a class="role" href="#contact"><div><h3>Industry Facilitator</h3><p>Lead a course such as NCCER Electrical Level 1, Biotechnology I or Computer Science at the Future of Work Lab.</p></div><span class="chip">Seasonal</span><span>Get in touch →</span></a><a class="role" href="#contact"><div><h3>Lab &amp; Studio Manager</h3><p>Run day-to-day operations of a lab such as Robotics or Biotech, including equipment, safety and industry-aligned projects.</p></div><span class="chip">Seasonal</span><span>Get in touch →</span></a></div>
 <p style="font-size:14px;color:var(--muted);margin-top:14px">Seasonal roles open ahead of each term. Email <span data-set="email">info@digitalready.org</span> to hear about the next round.</p>
 </div></div>
 <div class="sec"><div class="wrap"><div class="bigcta" style="background:var(--teal);color:#F6F5F0">
 <div style="flex:1 1 440px"><h2>Don't see your role?</h2><p style="color:#CFE3E0">We're always looking for instructors, mentors and industry volunteers. Email info@digitalready.org with a note and your resume.</p></div>
-<a class="btn lime" data-mailto href="mailto:info@digitalready.org">Email the team</a>
+<a class="btn lime" data-mailto="" href="mailto:info@digitalready.org">Email the team</a>
 </div></div></div>
 </section>
 
 <!-- CONTACT -->
-<section data-view="contact" hidden>
+<section data-view="contact" hidden="">
 <style>
 .cform{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:18px}
 .cform label{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:15px}
@@ -369,23 +373,23 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 <div class="sec"><div class="wrap split" style="align-items:flex-start">
 <form class="cform" id="cform" style="flex:2 1 520px;position:relative">
 <h2 style="font-size:30px">Send us a message</h2>
-<div class="two"><label>Full name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>
+<div class="two"><label>Full name<input name="name" autocomplete="name" required=""></label><label>Email<input type="email" name="email" autocomplete="email" required=""></label></div>
 <label>I'm reaching out as a…<select name="topic" id="topic"><option>Student or family member</option><option>Industry or school partner</option><option>Funder or donor</option><option>Job seeker or volunteer</option><option>Press or media</option><option>Something else</option></select></label>
-<label>Message<textarea name="message" rows="6" required></textarea></label>
+<label>Message<textarea name="message" rows="6" required=""></textarea></label>
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
-<button class="btn ink" type="submit" id="sendBtn" style="align-self:flex-start">Send message</button>
+<button class="btn ink" type="submit" id="sendBtn" style="align-self:flex-start">Send via email</button>
 <p id="formNote" role="status"></p>
 </form>
 <div class="side">
-<div class="card" style="background:var(--lime);color:#12161C;border:0"><h3>Email</h3><p style="color:#12161C;font-weight:600"><span data-set="email">info@digitalready.org</span></p><p data-set="phone" style="color:#12161C" hidden></p></div>
-<div class="card"><h3>Visit the lab</h3><p data-address>Future of Work Lab<br>3377 Washington Street<br>Jamaica Plain, Boston, MA</p></div>
-<div class="card"><h3>Ready to apply?</h3><p>Students can apply directly online.</p><a class="btn ink" data-apply href="https://form.typeform.com/to/xSyYRhRM?typeform-source=www.digitalready.org" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:6px">Start application ↗</a></div>
+<div class="card" style="background:var(--lime);color:#12161C;border:0"><h3>Email</h3><p style="color:#12161C;font-weight:600"><span data-set="email">info@digitalready.org</span></p><p data-set="phone" style="color:#12161C" hidden=""></p></div>
+<div class="card"><h3>Visit the lab</h3><p data-address="">Future of Work Lab<br>3377 Washington Street<br>Jamaica Plain, Boston, MA</p></div>
+<div class="card"><h3>Ready to apply?</h3><p>Students can apply directly online.</p><a class="btn ink" data-apply="" href="https://form.typeform.com/to/xSyYRhRM?typeform-source=www.digitalready.org" target="_blank" rel="noopener" style="align-self:flex-start;margin-top:6px">Start application ↗</a></div>
 </div>
 </div></div>
 </section>
 
 <!-- APPLY -->
-<section data-view="apply" hidden>
+<section data-view="apply" hidden="">
 <div class="ph"><div class="wrap"><p class="kick">Apply</p><h1>Start your pathway.</h1><p class="lead">Open to young people ages 16–24 who want to earn high school and college credits, industry credentials and work experience.</p></div></div>
 <div class="sec"><div class="wrap split" style="align-items:flex-start">
 <div class="card"><h3>Who can apply</h3><p>Young people ages 16–24 who are interested in STEM careers and preparing for their future.</p></div>
@@ -393,12 +397,12 @@ nav.open .cta{display:flex;order:4;padding-bottom:10px}}
 </div>
 <div class="wrap"><div class="bigcta" style="margin-top:48px">
 <div style="flex:1 1 440px"><h2>Ready to apply?</h2><p>The application takes a few minutes and opens in a new tab.</p></div>
-<a class="btn ink" data-apply href="https://form.typeform.com/to/xSyYRhRM?typeform-source=www.digitalready.org" target="_blank" rel="noopener">Start application ↗</a>
+<a class="btn ink" data-apply="" href="https://form.typeform.com/to/xSyYRhRM?typeform-source=www.digitalready.org" target="_blank" rel="noopener">Start application ↗</a>
 </div></div></div>
 </section>
 
 <!-- DONATE -->
-<section data-view="donate" hidden>
+<section data-view="donate" hidden="">
 <div class="ph"><div class="wrap"><p class="kick">Donate</p><h1>Invest in Boston's next innovators.</h1><p class="lead">Your support keeps six career pathways and the Future of Work Lab running for Boston youth.</p></div></div>
 <div class="sec"><div class="wrap">
 <div class="grid">
@@ -453,8 +457,22 @@ const show=()=>{
 window.addEventListener('hashchange',show);show();
 }
 </script>
-<script src="content-defaults.js"></script>
-<script src="firebase-config.js"></script>
-<script type="module" src="app.js"></script>
-</body>
-</html>
+
+
+
+
+
+<script>
+{
+const form=document.getElementById('cform'),note=document.getElementById('formNote');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=form.elements;
+  if(f.website.value)return;
+  const body=`Name: ${f.name.value}\nEmail: ${f.email.value}\nI'm reaching out as: ${f.topic.value}\n\n${f.message.value}`;
+  location.href='mailto:info@digitalready.org?subject='+encodeURIComponent('Website message: '+f.topic.value)+'&body='+encodeURIComponent(body);
+  note.textContent="Your email app should open with your message ready to send. If it doesn't, email us at info@digitalready.org.";
+});
+}
+</script>
+</body></html>
